@@ -5,9 +5,10 @@ export const NextLinkShim: React.ElementType<LinkProps> = ({
   children,
   ...props
 }) => {
+  // `className` was never applied to the anchor before Next.js 13, keep it that way
   return (
-    <Link {...props}>
-      <a>{children}</a>
+    <Link {...props} className={undefined}>
+      {children}
     </Link>
   )
 }

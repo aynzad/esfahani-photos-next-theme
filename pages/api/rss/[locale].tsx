@@ -46,7 +46,8 @@ export default async function handler(
       year: 'numeric'
     }).format(new Date())
 
-    const rssURL = req.url
+    // Next.js removes the `locale` query from `req.url` as it matches the route param
+    const rssURL = lang === defaultLocale ? req.url : `/rss.xml?locale=${lang}`
 
     const metadata = {
       title: asText(settings.data.name),

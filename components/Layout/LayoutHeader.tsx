@@ -35,10 +35,11 @@ const LayoutHeader: React.FC<Props> = memo(
               [classes.title__hero]: isHero
             })}
           >
-            <Link href="/">
-              <a className="hover:decoration-transparent focus:decoration-transparent">
-                <PrismicText field={settings.data.name} />
-              </a>
+            <Link
+              href="/"
+              className="hover:decoration-transparent focus:decoration-transparent"
+            >
+              <PrismicText field={settings.data.name} />
             </Link>
           </h2>
 

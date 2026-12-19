@@ -1,10 +1,11 @@
 /** @type {import('next').NextConfig} */
 /* eslint-disable @typescript-eslint/no-var-requires */
-const { withPlaiceholder } = require('@plaiceholder/next')
 const prismic = require('@prismicio/client')
 const fetch = require('node-fetch')
 
 const nextConfig = async () => {
+  // @plaiceholder/next v3 is published as ESM only
+  const { default: withPlaiceholder } = await import('@plaiceholder/next')
   let locales = ['en-us']
 
   try {
@@ -20,6 +21,7 @@ const nextConfig = async () => {
   return withPlaiceholder({
     reactStrictMode: true,
     images: {
+      qualities: [75, 100],
       remotePatterns: [
         {
           protocol: 'https',
