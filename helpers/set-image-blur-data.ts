@@ -1,4 +1,4 @@
-import type { ImageProps } from 'next/image'
+import type { ImageProps } from 'next/legacy/image'
 import type {
   EmptyImageFieldImage,
   FilledImageFieldImage

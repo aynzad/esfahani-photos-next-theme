@@ -1,8 +1,9 @@
-import Image from 'next/image'
-import type { ImageProps } from 'next/image'
 import { isFilled } from '@prismicio/helpers'
 import type { ImageFieldImage } from '@prismicio/types'
-import { buildURL, ImgixURLParams } from 'imgix-url-builder'
+import { buildURL } from 'imgix-url-builder'
+import type { ImgixURLParams } from 'imgix-url-builder'
+import type { ImageProps } from 'next/legacy/image'
+import Image from 'next/legacy/image'
 
 export type Props = Omit<ImageProps, 'src' | 'alt' | 'width' | 'height'> & {
   field: ImageFieldImage | null | undefined

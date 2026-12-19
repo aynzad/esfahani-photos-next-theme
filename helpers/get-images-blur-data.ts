@@ -8,7 +8,12 @@ export async function getImagesBlurData(
 
   for (const url of images) {
     if (url) {
-      const { base64 } = await getPlaiceholder(url)
+      const response = await fetch(url)
+      if (!response.ok) {
+        throw new Error(`Failed to fetch ${url}: ${response.status}`)
+      }
+      const buffer = Buffer.from(await response.arrayBuffer())
+      const { base64 } = await getPlaiceholder(buffer)
       imagesBlurData[url] = base64
     } else {
       imagesBlurData[url] = defaultImageBlurData

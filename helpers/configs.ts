@@ -1,5 +1,5 @@
 import { getRepositoryName } from '@prismicio/client'
-import { PrismicNextImageProps } from '@prismicio/next'
+import type { ImgixURLParams } from 'imgix-url-builder'
 
 export const apiEndpoint = process.env.NEXT_PUBLIC_API_ENDPOINT || ''
 
@@ -21,7 +21,7 @@ export const defaultImageBlurData =
 
 export const imageWatermarkUrl = process.env.NEXT_PUBLIC_IMAGE_WATERMARK_URL
 
-export const imgixWatermarkParams: PrismicNextImageProps['imgixParams'] =
+export const imgixWatermarkParams: ImgixURLParams | undefined =
   imageWatermarkUrl
     ? {
         markPad: 250,

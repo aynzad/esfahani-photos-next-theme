@@ -27,33 +27,34 @@
     "endOfLine": "auto"
   },
   "dependencies": {
-    "@plaiceholder/next": "^2.5.0",
+    "@plaiceholder/next": "^3.0.0",
     "@prismicio/client": "^6.7.1",
     "@prismicio/helpers": "^2.3.5",
-    "@prismicio/next": "^0.1.5",
+    "@prismicio/next": "^1.7.2",
     "@prismicio/react": "^2.5.0",
     "@prismicio/slice-simulator-react": "^0.2.2",
     "clsx": "^1.2.1",
     "imgix-url-builder": "^0.0.3",
     "keen-slider": "^6.8.2",
-    "next": "^12.3.1",
+    "next": "^15.5.31",
     "nextjs-progressbar": "^0.0.14",
     "node-fetch": "^3.2.10",
-    "plaiceholder": "^2.5.0",
+    "plaiceholder": "^3.0.0",
     "react": "18.2.0",
     "react-dom": "18.2.0",
     "react-use": "^17.4.0",
+    "sharp": "^0.35.5",
     "tailwind-nth-child": "^1.0.1"
   },
   "devDependencies": {
-    "@commitlint/cli": "^8.0.0",
-    "@commitlint/config-conventional": "^8.0.0",
-    "@commitlint/prompt-cli": "^8.0.0",
+    "@commitlint/cli": "^19.0.0",
+    "@commitlint/config-conventional": "^19.0.0",
+    "@commitlint/prompt-cli": "^19.0.0",
     "@prismicio/types": "^0.2.3",
     "@slicemachine/adapter-next": "^0.3.34",
     "@tailwindcss/aspect-ratio": "^0.4.0",
     "@tailwindcss/typography": "^0.5.7",
-    "@testing-library/jest-dom": "5.16.4",
+    "@testing-library/jest-dom": "5.17.0",
     "@testing-library/react": "13.2.0",
     "@testing-library/user-event": "14.2.0",
     "@types/node": "18.7.23",
@@ -63,7 +64,7 @@
     "autoprefixer": "^10.4.11",
     "concurrently": "^7.3.0",
     "eslint": "^8.24.0",
-    "eslint-config-next": "12.3.1",
+    "eslint-config-next": "15.5.31",
     "eslint-config-prettier": "^8.5.0",
     "eslint-plugin-import": "^2.26.0",
     "eslint-plugin-prettier": "^4.2.1",
@@ -77,6 +78,14 @@
     "slice-machine-ui": "^1.23.1",
     "tailwindcss": "^3.1.8",
     "typescript": "^4.8.4"
+  },
+  "overrides": {
+    "next": {
+      "postcss": "^8.5.23"
+    },
+    "@tailwindcss/typography": {
+      "postcss-selector-parser": "^6.1.5"
+    }
   },
   "repository": {
     "type": "git",

@@ -20,11 +20,11 @@ const LayoutHeaderNavLang: React.FC<
             <>
               {documentAlternateLanguages.includes(lang.id) ? (
                 <Link href={router.asPath} locale={lang.id}>
-                  <a>{getLanguageDisplayName(lang.id)}</a>
+                  {getLanguageDisplayName(lang.id)}
                 </Link>
               ) : (
                 <Link href="/" locale={lang.id}>
-                  <a>{getLanguageDisplayName(lang.id)}</a>
+                  {getLanguageDisplayName(lang.id)}
                 </Link>
               )}
             </>

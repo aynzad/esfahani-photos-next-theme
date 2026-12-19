@@ -51,10 +51,11 @@ export const GenreCard: React.FC<WithClassName<WithImagesBlurData<Props>>> =
             </h2>
           )}
 
-          <Link href={`/genres/${genre.uid}`}>
-            <a className="mt-2 whitespace-nowrap text-center text-3xl font-normal text-gray-600">
-              <PrismicText field={genre.data.title} />
-            </a>
+          <Link
+            href={`/genres/${genre.uid}`}
+            className="mt-2 whitespace-nowrap text-center text-3xl font-normal text-gray-600"
+          >
+            <PrismicText field={genre.data.title} />
           </Link>
         </figure>
       )

@@ -59,10 +59,11 @@ export const CollectionCard: React.FC<
             <PrismicText field={collection.data.title} />
           </figcaption>
 
-          <Link href={`/collections/${collection.uid}`}>
-            <a className="mt-[2px] whitespace-nowrap text-end text-xs text-gray-600">
-              {seeCollectionText}
-            </a>
+          <Link
+            href={`/collections/${collection.uid}`}
+            className="mt-[2px] whitespace-nowrap text-end text-xs text-gray-600"
+          >
+            {seeCollectionText}
           </Link>
         </div>
       </figure>

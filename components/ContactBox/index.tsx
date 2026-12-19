@@ -34,7 +34,7 @@ export const ContactBox: React.FC<WithClassName<WithImagesBlurData<Props>>> =
           </div>
         )}
 
-        {settings.data.contactBoxImages.length && (
+        {settings.data.contactBoxImages.length > 0 && (
           <section className={classes.images}>
             {settings.data.contactBoxImages
               .slice(0, CONTACT_BOX_MAX_IMAGES_COUNT)
